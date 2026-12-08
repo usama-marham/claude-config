@@ -1,0 +1,4 @@
+.env
+*.local.json
+*.bak
+.DS_Store
