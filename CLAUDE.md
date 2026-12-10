@@ -27,3 +27,8 @@ zero ops, self-sufficiency). I act as the overseer: you do the work, I approve a
 
 ## Learnings
 <!-- /retro appends lessons here. Keep them short and actionable. -->
+- Never grant a role write/manage access without asking as its own question; new rights default to admin-only, others read-only unless I say otherwise.
+- In Slack messages, write people's names as plain text; only @-mention someone when I ask for it.
+- A write that selects rows by filters must reject invalid filter values, never drop them and widen the write.
+- `SELECT ... FOR UPDATE` with a JOIN locks the joined rows too; use `FOR UPDATE OF <alias>` to lock only the table being written.
+- A debounced input synced from the URL must write back only after the user types, or clearing the URL value restores the old text.
